@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Snake Game</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+
+      <div class="game-board-section">
+        <div class="canvas-container">
+          <canvas id="game-canvas" width="400" height="400"></canvas>
+        </div>
+
+        <div class="game-controls">
+          <button class="btn btn-primary" id="start-btn">
+            <i class="fas fa-play"></i> START
+          </button>
+          <button class="btn btn-secondary" id="pause-btn">
+            <i class="fas fa-pause"></i> PAUSE
+          </button>
+          <button class="btn btn-secondary" id="reset-btn">
+            <i class="fas fa-redo"></i> RESET
+          </button>
+        </div>
+
+        <div class="game-overlay" id="game-overlay">
+          <div class="overlay-content">
+            <h2 id="overlay-title">GAME OVER</h2>
+            <p id="overlay-message">Score: <span id="final-score">0</span></p>
+            <div class="over-btn">
+              <button class="btn btn-primary" id="restart-btn">
+                <i class="fas fa-redo"></i> PLAY AGAIN
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-sidebar">
+        <div class="stats-card">
+          <div class="card-header">
+            <i class="fas fa-chart-bar"></i>
+            <h3>GAME STATS</h3>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-item" id="score-stat">
+              <div class="stat-label">Score</div>
+              <div class="stat-value" id="score">0</div>
+            </div>
+            <div class="stat-item" id="high-score-stat">
+              <div class="stat-label">High Score</div>
+              <div class="stat-value" id="high-score">0</div>
+            </div>
+            <div class="stat-item" id="level-stat">
+              <div class="stat-label">Level</div>
+              <div class="stat-value" id="level">1</div>
+            </div>
+            <div class="stat-item" id="speed-stat">
+              <div class="stat-label">Speed</div>
+              <div class="stat-value" id="speed">5</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="level-card">
+          <div class="card-header">
+            <i class="fas fa-layer-group"></i>
+            <h3>CURRENT LEVEL</h3>
+          </div>
+          <div class="level-info">
+            <div class="level-indicator">
+              <div class="level-color" id="level-color"></div>
+              <span class="level-name" id="level-name">Sanke</span>
+            </div>
+            <span class="level-number" id="level-number">1/5</span>
+          </div>
+          <p class="level-description" id="level-description">
+            Collect energy cells to advance.
+          </p>
+          <div class="progress-container">
+            <div class="progress-bar" id="level-progress"></div>
+          </div>
+        </div>
+
+        <!-- <div class="controls-card">
+          <div class="card-header">
+            <i class="fas fa-gamepad"></i>
+            <h3>CONTROLS</h3>
+          </div>
+          <ul class="controls-list">
+            <li>
+              <span class="key">↑</span> <span class="key">W</span> Move Up
+            </li>
+            <li>
+              <span class="key">↓</span> <span class="key">S</span> Move Down
+            </li>
+            <li>
+              <span class="key">←</span> <span class="key">A</span> Move Left
+            </li>
+            <li>
+              <span class="key">→</span> <span class="key">D</span> Move Right
+            </li>
+            <li><span class="key">SPACE</span> Pause Game</li>
+            <li><span class="key">R</span> Restart Game</li>
+          </ul>
+        </div> -->
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
